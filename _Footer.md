@@ -1,0 +1,1 @@
+Warning! If anyone says I'm Sunnystew and it's an alt, it's a scam! My tag is #3153 and my alt is skittle#8036. Do not trust anyone else that says it's me. Always check the tag. Stay safe buddy.
